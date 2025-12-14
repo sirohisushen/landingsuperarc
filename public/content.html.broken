@@ -1,0 +1,1130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SuperArc - Email Without the Inbox</title>
+    <meta name="description" content="SuperArc brings your Gmail and Outlook into Slack, Discord, WhatsApp, and Telegram. Powered by AI that reads, summarizes, and lets you reply.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">SuperArc</span>
+            </div>
+            <div class="nav-links">
+                <a href="#demo" class="nav-link">Demo</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#demo" class="nav-link">Demo</a>
+                <a href="#access" class="nav-link cta-btn">Get Early Access</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                AI-Powered Email Agent
+            </div>
+            <h1 class="hero-title">
+                Email without<br>
+                <span class="highlight">the inbox.</span>
+            </h1>
+            <p class="hero-subtitle">
+                SuperArc brings your Gmail and Outlook into the apps you already use — Slack, Discord, WhatsApp, Telegram — powered by AI that reads, summarizes, and lets you reply.
+            </p>
+            <div class="hero-cta">
+                <a href="#access" class="btn btn-primary">Get Early Access</a>
+                <a href="#demo" class="btn btn-secondary">Watch Demo</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">10,000+</div>
+                    <div class="stat-label">On Waitlist</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">5hrs</div>
+                    <div class="stat-label">Saved Daily</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">99%</div>
+                    <div class="stat-label">Accuracy</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-card">
+                <div class="problem-icon">😤</div>
+                <h2>You're drowning in emails</h2>
+                <p>Switching between apps. Missing important messages. Spending hours in your inbox instead of doing actual work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <h2 class="section-title">
+                You never have to open<br>
+                your inbox again.
+            </h2>
+            <p class="section-subtitle">
+                A full AI agent that operates in your favourite messaging apps
+            </p>
+
+            <div class="integrations-grid">
+                <div class="integration-card" data-platform="slack">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/>
+                        </svg>
+                    </div>
+                    <h3>Slack</h3>
+                    <p>Get emails as threads, reply inline</p>
+                </div>
+
+                <div class="integration-card" data-platform="discord">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                    </div>
+                    <h3>Discord</h3>
+                    <p>Private DMs with your email agent</p>
+                </div>
+
+                <div class="integration-card" data-platform="whatsapp">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat with your inbox on the go</p>
+                </div>
+
+                <div class="integration-card" data-platform="telegram">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12a12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472c-.18 1.898-.962 6.502-1.36 8.627c-.168.9-.499 1.201-.82 1.23c-.696.065-1.225-.46-1.9-.902c-1.056-.693-1.653-1.124-2.678-1.8c-1.185-.78-.417-1.21.258-1.91c.177-.184 3.247-2.977 3.307-3.23c.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345c-.48.33-.913.49-1.302.48c-.428-.008-1.252-.241-1.865-.44c-.752-.245-1.349-.374-1.297-.789c.027-.216.325-.437.893-.663c3.498-1.524 5.83-2.529 6.998-3.014c3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>Instant email summaries & actions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <h2 class="section-title">See it in action</h2>
+
+            <div class="demo-tabs">
+                <button class="demo-tab active" data-demo="slack">Slack Demo</button>
+                <button class="demo-tab" data-demo="discord">Discord Demo</button>
+                <button class="demo-tab" data-demo="client">SuperArc Client</button>
+            </div>
+
+            <div class="demo-content">
+                <!-- Slack Demo -->
+                <div class="demo-pane active" id="demo-slack">
+                    <div class="demo-image-container">
+                        <img src="/assets/demo-slack.png" alt="SuperArc Slack Integration Demo" class="demo-image" />
+                        <div class="demo-placeholder">
+                            <div class="placeholder-icon">📸</div>
+                            <p>Add your Slack demo screenshot here</p>
+                            <p class="placeholder-hint">Path: public/assets/demo-slack.png</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discord Demo -->
+                <div class="demo-pane" id="demo-discord">
+                    <div class="demo-image-container">
+                        <img src="/assets/demo-discord.png" alt="SuperArc Discord Integration Demo" class="demo-image" />
+                        <div class="demo-placeholder">
+                            <div class="placeholder-icon">📸</div>
+                            <p>Add your Discord demo screenshot here</p>
+                            <p class="placeholder-hint">Path: public/assets/demo-discord.png</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Client Demo -->
+                <div class="demo-pane" id="demo-client">
+                    <div class="demo-image-container">
+                        <img src="/assets/demo-client.png" alt="SuperArc Desktop Client Demo" class="demo-image" />
+                        <div class="demo-placeholder">
+                            <div class="placeholder-icon">📸</div>
+                            <p>Add your SuperArc Client screenshot here</p>
+                            <p class="placeholder-hint">Path: public/assets/demo-client.png</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem-section">
+        <div class="container">
+            <div class="problem-card">
+                <div class="problem-icon">😤</div>
+                <h2>You're drowning in emails</h2>
+                <p>Switching between apps. Missing important messages. Spending hours in your inbox instead of doing actual work.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <h2 class="section-title">
+                You never have to open<br>
+                your inbox again.
+            </h2>
+            <p class="section-subtitle">
+                A full AI agent that operates in your favourite messaging apps
+            </p>
+
+            <div class="integrations-grid">
+                <div class="integration-card" data-platform="slack">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zM6.313 15.165a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zM8.834 6.313a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zM18.956 8.834a2.528 2.528 0 0 1 2.522-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.522V8.834zM17.688 8.834a2.528 2.528 0 0 1-2.523 2.521 2.527 2.527 0 0 1-2.52-2.521V2.522A2.527 2.527 0 0 1 15.165 0a2.528 2.528 0 0 1 2.523 2.522v6.312zM15.165 18.956a2.528 2.528 0 0 1 2.523 2.522A2.528 2.528 0 0 1 15.165 24a2.527 2.527 0 0 1-2.52-2.522v-2.522h2.52zM15.165 17.688a2.527 2.527 0 0 1-2.52-2.523 2.526 2.526 0 0 1 2.52-2.52h6.313A2.527 2.527 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.523h-6.313z"/>
+                        </svg>
+                    </div>
+                    <h3>Slack</h3>
+                    <p>Get emails as threads, reply inline</p>
+                </div>
+
+                <div class="integration-card" data-platform="discord">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515a.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0a12.64 12.64 0 0 0-.617-1.25a.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057a19.9 19.9 0 0 0 5.993 3.03a.078.078 0 0 0 .084-.028a14.09 14.09 0 0 0 1.226-1.994a.076.076 0 0 0-.041-.106a13.107 13.107 0 0 1-1.872-.892a.077.077 0 0 1-.008-.128a10.2 10.2 0 0 0 .372-.292a.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127a12.299 12.299 0 0 1-1.873.892a.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028a19.839 19.839 0 0 0 6.002-3.03a.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.956-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419c0-1.333.955-2.419 2.157-2.419c1.21 0 2.176 1.096 2.157 2.42c0 1.333-.946 2.418-2.157 2.418z"/>
+                        </svg>
+                    </div>
+                    <h3>Discord</h3>
+                    <p>Private DMs with your email agent</p>
+                </div>
+
+                <div class="integration-card" data-platform="whatsapp">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat with your inbox on the go</p>
+                </div>
+
+                <div class="integration-card" data-platform="telegram">
+                    <div class="integration-icon">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12a12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472c-.18 1.898-.962 6.502-1.36 8.627c-.168.9-.499 1.201-.82 1.23c-.696.065-1.225-.46-1.9-.902c-1.056-.693-1.653-1.124-2.678-1.8c-1.185-.78-.417-1.21.258-1.91c.177-.184 3.247-2.977 3.307-3.23c.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345c-.48.33-.913.49-1.302.48c-.428-.008-1.252-.241-1.865-.44c-.752-.245-1.349-.374-1.297-.789c.027-.216.325-.437.893-.663c3.498-1.524 5.83-2.529 6.998-3.014c3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                        </svg>
+                    </div>
+                    <h3>Telegram</h3>
+                    <p>Instant email summaries & actions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+    <section id="how-it-works" class="how-section">
+        <div class="container">
+            <h2 class="section-title">How it works</h2>
+            <p class="section-subtitle">Set up in minutes, save hours every day</p>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Connect Your Email</h3>
+                        <p>Link Gmail, Outlook, or both. OAuth secure, no passwords stored.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Choose Your Apps</h3>
+                        <p>Pick where you want to receive emails: Slack, Discord, WhatsApp, or Telegram.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Set Your Preferences</h3>
+                        <p>Train the AI on what matters to you. VIP senders, urgent keywords, and more.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Start Living Inbox-Free</h3>
+                        <p>Your AI agent takes over. Get summaries, reply naturally, stay in flow.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">What you get</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Email in Your Messaging Apps</h3>
+                    <p>Receive and reply to emails directly in Slack, Discord, WhatsApp, or Telegram.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>
+                        </svg>
+                    </div>
+                    <h3>AI Reads & Summarizes</h3>
+                    <p>See what each email is about in one sentence. Skip reading entire threads.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                            <polyline points="22 4 12 14.01 9 11.01"/>
+                        </svg>
+                    </div>
+                    <h3>Auto-Filter Spam</h3>
+                    <p>Newsletters and promotional emails never reach you. Only important messages show up.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                        </svg>
+                    </div>
+                    <h3>Bank-Level Security</h3>
+                    <p>End-to-end encryption. SOC 2 compliant. Your emails never train our AI.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                        </svg>
+                    </div>
+                    <h3>Email Analytics</h3>
+                    <p>See response times, busiest hours, and top senders. Know where your time goes.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                            <line x1="8" y1="21" x2="16" y2="21"/>
+                            <line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </div>
+                    <h3>Desktop App</h3>
+                    <p>Clean interface for focused work. Syncs with all your messaging platforms.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+        <div class="container">
+            <h2 class="section-title">Built for how you actually work</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h3>AI Email Assistant</h3>
+                    <p>Reads your emails, identifies what's important, and surfaces it where you work. Saves you 2+ hours daily.</p>
+                    <ul class="feature-list">
+                        <li>Smart prioritization</li>
+                        <li>Contextual summaries</li>
+                        <li>Auto-categorization</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Reply from Anywhere</h3>
+                    <p>Send emails directly from Slack, Discord, WhatsApp, or Telegram. Never open Gmail again.</p>
+                    <ul class="feature-list">
+                        <li>Natural language replies</li>
+                        <li>Tone adjustment</li>
+                        <li>Quick actions</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Auto-Filter Noise</h3>
+                    <p>Automatically hides newsletters, promotions, and spam. Only urgent emails reach you.</p>
+                    <ul class="feature-list">
+                        <li>Custom filters</li>
+                        <li>VIP notifications</li>
+                        <li>Snooze & schedule</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h3>Enterprise Security</h3>
+                    <p>Bank-level encryption. SOC 2 compliant. Your emails never train our AI models.</p>
+                    <ul class="feature-list">
+                        <li>Zero-knowledge architecture</li>
+                        <li>On-premise options</li>
+                        <li>Full data control</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3>Email Analytics</h3>
+                    <p>Track response times, email volume, and productivity. Identify time-wasters.</p>
+                    <ul class="feature-list">
+                        <li>Response time tracking</li>
+                        <li>Email volume insights</li>
+                        <li>Productivity reports</li>
+                    </ul>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Desktop Client</h3>
+                    <p>Clean desktop app for deep work. Syncs with all your messaging platforms.</p>
+                    <ul class="feature-list">
+                        <li>Distraction-free design</li>
+                        <li>Keyboard shortcuts</li>
+                        <li>Real-time sync</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="how-section">
+        <div class="container">
+            <h2 class="section-title">How it works</h2>
+            <p class="section-subtitle">Set up in minutes, save hours every day</p>
+
+            <div class="steps-container">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Connect Your Email</h3>
+                        <p>Link Gmail, Outlook, or both. OAuth secure, no passwords stored.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Choose Your Apps</h3>
+                        <p>Pick where you want to receive emails: Slack, Discord, WhatsApp, or Telegram.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Set Your Preferences</h3>
+                        <p>Train the AI on what matters to you. VIP senders, urgent keywords, and more.</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Start Living Inbox-Free</h3>
+                        <p>Your AI agent takes over. Get summaries, reply naturally, stay in flow.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo-section">
+        <div class="container">
+            <h2 class="section-title">See it in action</h2>
+
+            <div class="demo-tabs">
+                <button class="demo-tab active" data-demo="slack">Slack Demo</button>
+                <button class="demo-tab" data-demo="discord">Discord Demo</button>
+                <button class="demo-tab" data-demo="client">SuperArc Client</button>
+            </div>
+
+            <div class="demo-content">
+                <!-- Slack Demo -->
+                <div class="demo-pane active" id="demo-slack">
+                    <div class="demo-window">
+                        <div class="demo-window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">#superarc-inbox</div>
+                        </div>
+                        <div class="demo-messages">
+                            <div class="demo-message bot">
+                                <div class="message-avatar">🤖</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">SuperArc</span>
+                                        <span class="message-time">9:42 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        <strong>📧 New Email from Sarah Chen (CEO</strong>, TechCorp)</strong><br>
+                                        <em>Subject: Q4 Partnership Discussion</em><br><br>
+                                        <strong>Summary:</strong> Sarah wants to schedule a call next week to discuss a potential partnership. She's interested in integrating SuperArc with their enterprise platform.<br><br>
+                                        <strong>Priority:</strong> High 🔴<br>
+                                        <strong>Suggested Actions:</strong><br>
+                                        • Reply with calendar availability<br>
+                                        • Ask about specific integration requirements
+                                    </div>
+                                    <div class="message-actions">
+                                        <button class="action-btn">✍️ Reply</button>
+                                        <button class="action-btn">📅 Schedule</button>
+                                        <button class="action-btn">👁️ Read Full</button>
+                                        <button class="action-btn">⏰ Snooze</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="demo-message user">
+                                <div class="message-avatar">👤</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">You</span>
+                                        <span class="message-time">9:43 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        Reply: I'm available Tuesday or Thursday afternoon. Let's chat about the integration.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="demo-message bot">
+                                <div class="message-avatar">🤖</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">SuperArc</span>
+                                        <span class="message-time">9:43 AM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        ✅ <strong>Email sent to Sarah Chen</strong><br><br>
+                                        <em>"Hi Sarah,<br><br>Thanks for reaching out! I'd love to discuss the partnership opportunity.<br><br>I'm available Tuesday or Thursday afternoon next week. Let me know what works best for you, and we can dive into the integration requirements.<br><br>Looking forward to it!<br><br>Best regards"</em>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Discord Demo -->
+                <div class="demo-pane" id="demo-discord">
+                    <div class="demo-window discord">
+                        <div class="demo-window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">@SuperArc DM</div>
+                        </div>
+                        <div class="demo-messages">
+                            <div class="demo-message bot">
+                                <div class="message-avatar">⚡</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">SuperArc Bot</span>
+                                        <span class="message-time">Today at 2:15 PM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        <div class="embed">
+                                            <div class="embed-header">📨 3 New Emails</div>
+                                            <div class="embed-body">
+                                                <strong>1. Team Standup Notes</strong> - Jamie<br>
+                                                <em>Summary: Sprint progress update, 2 blockers identified</em><br><br>
+
+                                                <strong>2. Invoice #2847</strong> - Accounting Dept<br>
+                                                <em>Summary: Monthly subscription payment due</em><br><br>
+
+                                                <strong>3. Product Feedback</strong> - Alex Rodriguez<br>
+                                                <em>Summary: User requesting mobile app feature</em>
+                                            </div>
+                                            <div class="embed-footer">
+                                                Reply with a number to open, or "summarize all"
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="demo-message user">
+                                <div class="message-avatar">👤</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">You</span>
+                                        <span class="message-time">Today at 2:16 PM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        3
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="demo-message bot">
+                                <div class="message-avatar">⚡</div>
+                                <div class="message-content">
+                                    <div class="message-header">
+                                        <span class="message-name">SuperArc Bot</span>
+                                        <span class="message-time">Today at 2:16 PM</span>
+                                    </div>
+                                    <div class="message-text">
+                                        <div class="embed">
+                                            <div class="embed-header">Product Feedback - Alex Rodriguez</div>
+                                            <div class="embed-body">
+                                                Alex is a power user who loves SuperArc but wishes there was a mobile app for on-the-go access. He's currently using the web version on his phone but finds it less convenient.<br><br>
+
+                                                <strong>Sentiment:</strong> Positive with suggestions<br>
+                                                <strong>Priority:</strong> Medium<br>
+                                                <strong>Suggested Response:</strong> Thank him for feedback, let him know mobile is on the roadmap
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="message-actions">
+                                        <button class="action-btn">Reply</button>
+                                        <button class="action-btn">Forward</button>
+                                        <button class="action-btn">Archive</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Client Demo -->
+                <div class="demo-pane" id="demo-client">
+                    <div class="demo-window client">
+                        <div class="demo-window-header">
+                            <div class="window-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="window-title">SuperArc Client</div>
+                        </div>
+                        <div class="client-layout">
+                            <div class="client-sidebar">
+                                <div class="client-nav-item active">
+                                    <span class="nav-icon">📥</span>
+                                    <span>Priority</span>
+                                    <span class="badge">3</span>
+                                </div>
+                                <div class="client-nav-item">
+                                    <span class="nav-icon">👥</span>
+                                    <span>People</span>
+                                </div>
+                                <div class="client-nav-item">
+                                    <span class="nav-icon">📂</span>
+                                    <span>Projects</span>
+                                </div>
+                                <div class="client-nav-item">
+                                    <span class="nav-icon">📰</span>
+                                    <span>Newsletters</span>
+                                    <span class="badge">12</span>
+                                </div>
+                                <div class="client-nav-item">
+                                    <span class="nav-icon">✅</span>
+                                    <span>Done</span>
+                                </div>
+                            </div>
+                            <div class="client-main">
+                                <div class="client-list">
+                                    <div class="client-email active">
+                                        <div class="email-sender">Sarah Chen</div>
+                                        <div class="email-subject">Q4 Partnership Discussion</div>
+                                        <div class="email-preview">Wants to schedule call about enterprise integration...</div>
+                                        <div class="email-meta">
+                                            <span class="email-priority high">High</span>
+                                            <span class="email-time">2 min ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="client-email">
+                                        <div class="email-sender">Design Team</div>
+                                        <div class="email-subject">New mockups ready for review</div>
+                                        <div class="email-preview">Figma link attached, feedback requested by EOD...</div>
+                                        <div class="email-meta">
+                                            <span class="email-priority medium">Medium</span>
+                                            <span class="email-time">1 hour ago</span>
+                                        </div>
+                                    </div>
+                                    <div class="client-email">
+                                        <div class="email-sender">Mike Johnson</div>
+                                        <div class="email-subject">Security audit results</div>
+                                        <div class="email-preview">All tests passed, minor recommendations included...</div>
+                                        <div class="email-meta">
+                                            <span class="email-priority low">Low</span>
+                                            <span class="email-time">3 hours ago</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="client-detail">
+                                    <div class="detail-header">
+                                        <div class="detail-sender">
+                                            <div class="sender-avatar">SC</div>
+                                            <div>
+                                                <div class="sender-name">Sarah Chen</div>
+                                                <div class="sender-email">sarah.chen@techcorp.com</div>
+                                            </div>
+                                        </div>
+                                        <div class="detail-actions">
+                                            <button class="icon-btn">⭐</button>
+                                            <button class="icon-btn">🗑️</button>
+                                            <button class="icon-btn">⋯</button>
+                                        </div>
+                                    </div>
+                                    <div class="detail-subject">Q4 Partnership Discussion</div>
+                                    <div class="detail-body">
+                                        <p>Hi there,</p>
+                                        <p>I hope this email finds you well. I've been following SuperArc's progress and I'm impressed with what you're building.</p>
+                                        <p>I'd love to schedule a call next week to discuss a potential partnership opportunity. We're looking to integrate advanced email management capabilities into our enterprise platform, and SuperArc seems like a perfect fit.</p>
+                                        <p>Are you available for a 30-minute call on Tuesday or Thursday afternoon?</p>
+                                        <p>Best regards,<br>Sarah</p>
+                                    </div>
+                                    <div class="detail-reply">
+                                        <textarea placeholder="Type your reply... (AI will help you craft it)"></textarea>
+                                        <div class="reply-actions">
+                                            <button class="btn-small">✨ AI Enhance</button>
+                                            <button class="btn-primary-small">Send</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Loved by professionals everywhere</h2>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"SuperArc gave me my life back. I went from spending 3 hours a day in my inbox to maybe 15 minutes. Game changer."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MK</div>
+                        <div>
+                            <div class="author-name">Maya Kapoor</div>
+                            <div class="author-title">VP of Product, Zenith AI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"I was skeptical about AI reading my emails, but the privacy features are rock solid. And it actually works better than I do at triaging."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JR</div>
+                        <div>
+                            <div class="author-name">James Rodriguez</div>
+                            <div class="author-title">CTO, SecureBank</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The Slack integration is perfect. My team can see important emails without leaving our workspace. Productivity is up 40%."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LT</div>
+                        <div>
+                            <div class="author-name">Lisa Thompson</div>
+                            <div class="author-title">Head of Operations, BuildCo</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Finally, an email tool that doesn't feel like another inbox. SuperArc just gets it. The WhatsApp integration is genius."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">DM</div>
+                        <div>
+                            <div class="author-name">David Martinez</div>
+                            <div class="author-title">Founder, StartupStudio</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The AI summaries are incredibly accurate. I can process 100 emails in the time it used to take me to read 10."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AN</div>
+                        <div>
+                            <div class="author-name">Aisha Nkrumah</div>
+                            <div class="author-title">Partner, LegalTech Solutions</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Best investment I've made in my productivity stack. The ROI is immediate and measurable."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">TC</div>
+                        <div>
+                            <div class="author-name">Tom Chen</div>
+                            <div class="author-title">CEO, GrowthMetrics</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing-section">
+        <div class="container">
+            <h2 class="section-title">Simple, transparent pricing</h2>
+            <p class="section-subtitle">Choose the plan that works for you</p>
+
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-badge">For Individuals</div>
+                    <h3 class="pricing-title">Starter</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">$19</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 1 email account</li>
+                        <li>✓ 2 messaging app integrations</li>
+                        <li>✓ 500 emails/month processed</li>
+                        <li>✓ Basic AI summaries</li>
+                        <li>✓ SuperArc client access</li>
+                        <li>✓ Email support</li>
+                    </ul>
+                    <a href="#access" class="btn btn-outline">Get Started</a>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="pricing-badge highlight">Most Popular</div>
+                    <h3 class="pricing-title">Professional</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">$49</span>
+                        <span class="price-period">/month</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ 3 email accounts</li>
+                        <li>✓ All messaging app integrations</li>
+                        <li>✓ Unlimited emails processed</li>
+                        <li>✓ Advanced AI with learning</li>
+                        <li>✓ Priority support</li>
+                        <li>✓ Analytics & insights</li>
+                        <li>✓ Custom filters & rules</li>
+                        <li>✓ Team sharing (up to 5)</li>
+                    </ul>
+                    <a href="#access" class="btn btn-primary">Get Started</a>
+                </div>
+
+                <div class="pricing-card">
+                    <div class="pricing-badge">For Teams</div>
+                    <h3 class="pricing-title">Enterprise</h3>
+                    <div class="pricing-price">
+                        <span class="price-amount">Custom</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>✓ Unlimited email accounts</li>
+                        <li>✓ All integrations + custom</li>
+                        <li>✓ Unlimited processing</li>
+                        <li>✓ On-premise deployment option</li>
+                        <li>✓ Dedicated support</li>
+                        <li>✓ Custom AI training</li>
+                        <li>✓ SSO & advanced security</li>
+                        <li>✓ SLA guarantee</li>
+                        <li>✓ White-label options</li>
+                    </ul>
+                    <a href="#access" class="btn btn-outline">Contact Sales</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section">
+        <div class="container">
+            <h2 class="section-title">Frequently asked questions</h2>
+
+            <div class="faq-grid">
+                <div class="faq-item">
+                    <div class="faq-question">How secure is SuperArc?</div>
+                    <div class="faq-answer">
+                        We use end-to-end encryption and never store your emails permanently. All data is encrypted at rest and in transit. We're SOC 2 Type II compliant and GDPR ready. Your data is never used to train our AI models.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Does it work with my existing email?</div>
+                    <div class="faq-answer">
+                        Yes! SuperArc works with Gmail, Google Workspace, Outlook, and Office 365. We use OAuth for secure authentication, so we never see your password.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Can I still use my regular email client?</div>
+                    <div class="faq-answer">
+                        Absolutely. SuperArc works alongside your existing setup. All emails stay in your inbox, and any actions you take in SuperArc sync back to your email provider.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">How does the AI actually work?</div>
+                    <div class="faq-answer">
+                        Our AI analyzes email content, sender patterns, and your behavior to understand what's important. It learns your preferences over time and gets smarter at prioritizing and summarizing.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">What if I need to cancel?</div>
+                    <div class="faq-answer">
+                        You can cancel anytime, no questions asked. Your data remains accessible for 30 days after cancellation, then it's permanently deleted.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">Do you offer a free trial?</div>
+                    <div class="faq-answer">
+                        Yes! Early access users get a 30-day free trial with full access to all Professional features. No credit card required.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Early Access Form -->
+    <section id="access" class="access-section">
+        <div class="container">
+            <div class="access-content">
+                <div class="access-left">
+                    <h2 class="section-title">Get early access</h2>
+                    <p class="section-subtitle">Join 10,000+ professionals on the waitlist</p>
+                    <div class="access-benefits">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🎁</span>
+                            <div>
+                                <strong>30-day free trial</strong>
+                                <p>Full access to Professional features</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">💰</span>
+                            <div>
+                                <strong>50% lifetime discount</strong>
+                                <p>Early adopter pricing forever</p>
+                            </div>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🚀</span>
+                            <div>
+                                <strong>Priority onboarding</strong>
+                                <p>Dedicated support to get you started</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="access-right">
+                    <form id="waitlistForm" class="access-form">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required placeholder="John Doe">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Work Email</label>
+                            <input type="email" id="email" name="email" required placeholder="john@company.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company" placeholder="Acme Inc. (optional)">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="role">Role</label>
+                            <select id="role" name="role" required>
+                                <option value="">Select your role</option>
+                                <option value="founder">Founder / CEO</option>
+                                <option value="executive">Executive / VP</option>
+                                <option value="manager">Manager</option>
+                                <option value="engineer">Engineer</option>
+                                <option value="designer">Designer</option>
+                                <option value="sales">Sales / Business Dev</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Preferred Integration</label>
+                            <div class="checkbox-group">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="integration" value="slack">
+                                    <span>Slack</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="integration" value="discord">
+                                    <span>Discord</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="integration" value="whatsapp">
+                                    <span>WhatsApp</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" name="integration" value="telegram">
+                                    <span>Telegram</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="emailVolume">Daily Email Volume</label>
+                            <select id="emailVolume" name="emailVolume" required>
+                                <option value="">Select volume</option>
+                                <option value="0-50">0-50 emails/day</option>
+                                <option value="50-100">50-100 emails/day</option>
+                                <option value="100-200">100-200 emails/day</option>
+                                <option value="200+">200+ emails/day</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span class="btn-text">Join the Waitlist</span>
+                            <span class="btn-loader" style="display: none;">⏳</span>
+                        </button>
+
+                        <p class="form-note">We respect your privacy. No spam, ever.</p>
+
+                        <div id="formMessage" class="form-message"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">SuperArc</span>
+                    </div>
+                    <p class="footer-description">
+                        Email without the inbox. Powered by AI that works where you do.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">𝕏</a>
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">f</a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Product</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#demo">Demo</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Roadmap</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">API</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 SuperArc Technologies, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Firebase SDK -->
+
+
+</body>
+</html>

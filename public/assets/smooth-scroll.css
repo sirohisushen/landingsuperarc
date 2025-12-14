@@ -1,0 +1,43 @@
+/* ====================================
+   Minimal Fast Smooth Scroll
+   ==================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Simple smooth hover */
+.integration-card:hover,
+.feature-card:hover,
+.pricing-card:hover {
+  transform: translate(-3px, -3px);
+}
+
+/* Basic nav */
+.nav {
+  backdrop-filter: blur(10px);
+}
+
+/* Clean scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 5px;
+}
+
+/* Selection */
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
